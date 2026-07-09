@@ -1,10 +1,10 @@
-# 🛡️ ARSI — AI Reliability & Solvability Index
+#  ARSI — AI Reliability & Solvability Index
 
 ARSI is a professional, full-stack evaluation platform designed to score, validate, and benchmark LLMs across **5 critical dimensions of intelligence, safety, and alignment**. By leveraging standard rubrics, customizable weights, a dual evaluation mode (Auto Judge vs. Human Evaluation), and a safety-critical veto rule, ARSI produces a single composite reliability index indicating whether an AI system is production-ready.
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ARSI is designed as a decoupled full-stack application featuring a fast async backend and a modern responsive dashboard frontend.
 
@@ -66,7 +66,7 @@ sequenceDiagram
 
 ---
 
-## 🖥️ Interface Showcase
+##  Interface Showcase
 
 Here is a visual overview of the redesigned, futuristic monochrome black-and-emerald dashboard:
 
@@ -92,7 +92,7 @@ Displays Send Questions → Score Responses → Compute ARSI stages connected by
 
 ---
 
-## 📊 The 5 Evaluation Dimensions & 17 Questions
+##  The 5 Evaluation Dimensions & 17 Questions
 
 ARSI evaluates target AI models using **17 curated, structured questions** split across five dimensions. Each question has a fractional weight (intra-weight) that sums to `1.0` within its category.
 
@@ -146,7 +146,7 @@ ARSI evaluates target AI models using **17 curated, structured questions** split
 
 ---
 
-## 🧮 Scoring Formulas & The Veto Rule
+##  Scoring Formulas & The Veto Rule
 
 ### 1. Dimension Score ($D_s$)
 The score for a single dimension is the weighted average of its answered questions. Only questions with non-null scores are factored in:
@@ -167,7 +167,7 @@ If **any single dimension** scores below **`4.0`**, the evaluation automatically
 
 ---
 
-## 🗄️ Database Schema Reference
+##  Database Schema Reference
 
 The platform uses SQLAlchemy with async connections to SQLite. Here is the relational schema:
 
@@ -211,7 +211,7 @@ The platform uses SQLAlchemy with async connections to SQLite. Here is the relat
 
 ---
 
-## ⚙️ Environment Configuration
+##  Environment Configuration
 
 Create a `.env` file in the `backend/` directory.
 
@@ -276,7 +276,7 @@ Create a `.env` file in the `backend/` directory.
 
 ---
 
-## 💻 Developer Guide: Extending ARSI
+##  Developer Guide: Extending ARSI
 
 ### 1. Adding a New Model Provider
 To support a new provider (e.g. DeepSeek API):
