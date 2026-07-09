@@ -66,6 +66,32 @@ sequenceDiagram
 
 ---
 
+## 🖥️ Interface Showcase
+
+Here is a visual overview of the redesigned, futuristic monochrome black-and-emerald dashboard:
+
+### 1. Hero & Interactive Orbital Blueprint Map
+Matches model nodes connected to ARSI via blueprint paths with parallax mouse effects.
+![Hero & Orbit](docs/images/hero.png)
+
+### 2. The 5 Intelligence & Reliability Dimensions
+Displays standard weights, description, and core evaluation criteria in glassmorphic cards.
+![Reliability Dimensions](docs/images/dimensions.png)
+
+### 3. Automated Judge Pipeline (Live Demo Simulation)
+Allows starting a simulated run to view real-time score updates, log outputs, radial gauge filling, and radar chart generation.
+![Live Demo Simulation](docs/images/live_demo.png)
+
+### 4. Interactive Ranks Leaderboard
+Enables checking and expanding rankings of top frontier models and user runs.
+![ARSI Leaderboard](docs/images/leaderboard.png)
+
+### 5. Evaluation Workflow Pipeline
+Displays Send Questions → Score Responses → Compute ARSI stages connected by animated pulses.
+![Workflow Pipeline](docs/images/pipeline.png)
+
+---
+
 ## 📊 The 5 Evaluation Dimensions & 17 Questions
 
 ARSI evaluates target AI models using **17 curated, structured questions** split across five dimensions. Each question has a fractional weight (intra-weight) that sums to `1.0` within its category.
